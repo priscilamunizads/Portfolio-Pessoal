@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+    <title>Portfólio Pessoal - Tecnologia</title>
+    <link rel="stylesheet" href="./styles.css">
+</head>
+    <body>
+
+       <header class="navbar">
+    <!-- Lado Esquerdo: Logo -->
+    <div class="logo">
+        <a href="/">PMV<span>Tech</span></a>
+    </div>
+
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir Menu">☰</button>
+
+        <nav class="nav-links" id="navLinks">
+            <ul class="menu-principal">
+                <li><a href="#sobre" class="nav-item">Sobre Mim</a></li>
+                <li><a href="#formacao" class="nav-item">Formação</a></li>
+                <li><a href="#portfolio" class="nav-item">Portfólio</a></li>
+                <li><a href="#contato" class="nav-item">Contato</a></li>
+            </ul>
+        </nav>
+
+        <button id="themeToggle" class="theme-btn" aria-label="Alternar Tema">🌙</button>
+    </header>
+
+    <main class="conteudo-principal">  
+        
+        <section id="sobre" class="secao-site">
+            <div class="secao-card">
+                <h2>Sobre Mim</h2>
+                <div class="secao-conteudo">
+                    <p><strong>Olá! Sou estudante de Análise e Desenvolvimento de Sistemas (ADS)</strong> e estou consolidando minha transição de carreira para a área de tecnologia, com foco em desenvolvimento Full Stack e Backend.</p>
+                    <p>Busco aplicar uma sólida capacidade analítica e de resolução de problemas na construção de códigos limpos, modulares e eficientes. Desenvolvo projetos práticos utilizando linguagens como Java e Python, sempre prezando por boas práticas de arquitetura, Programação Orientada a Objetos (POO) e controle de versão rigoroso com Git e GitHub.</p>
+                    <p>Sou uma profissional comunicativa, organizada e movida pelo aprendizado contínuo, constantemente aprimorando minhas competências técnicas para entregar soluções que otimizem processos e agreguem valor real aos usuários e negócios.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="formacao" class="secao-site">
+            <div class="secao-card">
+                <h2>Formação</h2>
+                <div class="secao-conteudo">
+                    <p><strong>Ensino Superior:</strong><br>Análise e Desenvolvimento de Sistemas<br>Universidade: Uninter (Cursando)</p>
+                    <p><strong>Idiomas:</strong><br>Português (Nativo)</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="portfolio" class="secao-site">
+            <div class="secao-card">
+                <h2>Portfólio</h2>
+                <div class="secao-conteudo">
+                    <div class="projeto-item">
+                        <h3>• Sistema de Cofrinho de Moedas (Java)</h3>
+                        <p>Aplicação backend desenvolvida aplicando conceitos de Programação Orientada a Objetos (POO), herança e polimorfismo para gerenciar e converter moedas de forma dinâmica e automatizada.</p>
+                    </div>
+                    <div class="projeto-item">
+                        <h3>• Aplicativo para Plano de Saúde</h3>
+                        <p>Plataforma para gerenciamento ágil de agendamentos de consultas médicas e mapeamento inteligente de redes credenciadas.</p>
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+
+        <section id="contato" class="secao-site">
+            <div class="secao-card">
+                <h2>Contato</h2>
+                <p class="sub-contato">Preencha o formulário abaixo para enviar uma mensagem diretamente para mim.</p>
+                
+                <form id="formContato" class="form-contato" novalidate>
+                    <div class="form-group">
+                        <label for="nome">Nome:</label>
+                        <input type="text" id="nome" name="nome" placeholder="Seu nome completo">
+                        <span class="error-message" id="erroNome"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">E-mail:</label>
+                        <input type="email" id="email" name="email" placeholder="usuario@dominio.com">
+                        <span class="error-message" id="erroEmail"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="mensagem">Mensagem:</label>
+                        <textarea id="mensagem" name="mensagem" rows="5" placeholder="Escreva sua mensagem aqui..."></textarea>
+                        <span class="error-message" id="erroMensagem"></span>
+                    </div>
+
+                    <button type="submit" class="btn-enviar">Enviar Mensagem</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Todos os direitos reservados. 2026.</p>
+    </footer>
+
+    <div id="successModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" id="closeModal">&times;</span>
+            <div class="modal-icon">✓</div>
+            <h3>Mensagem enviada com sucesso!</h3>
+            <p>Obrigado pelo contato. Retornarei o mais breve possível.</p>
+        </div>
+    </div>
+
+    <script src="./scripts.js"></script>
+</body>
+</html>
+
